@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopAlpha - Products</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="brand">🛒 ShopAlpha</a>
+    <div class="nav-links">
+      <input id="searchInput" type="text" placeholder="Search products..." />
+      <a href="cart.html">Cart <span id="cartCount" class="badge">0</span></a>
+      <a href="login.html" id="authLink">Login</a>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <h1>Welcome to ShopAlpha</h1>
+    <p>Discover quality products at unbeatable prices</p>
+  </div>
+
+  <main class="container">
+    <div class="filters">
+      <button class="filter-btn active" data-cat="">All</button>
+      <button class="filter-btn" data-cat="Electronics">Electronics</button>
+      <button class="filter-btn" data-cat="Footwear">Footwear</button>
+      <button class="filter-btn" data-cat="Accessories">Accessories</button>
+      <button class="filter-btn" data-cat="Kitchen">Kitchen</button>
+      <button class="filter-btn" data-cat="Sports">Sports</button>
+    </div>
+    <div id="productsGrid" class="products-grid"></div>
+  </main>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>
